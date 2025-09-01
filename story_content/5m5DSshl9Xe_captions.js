@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"WEBVTT%0D%0AKind:%20captions%0D%0ASource:%20Articulate%20Closed%20Captions%20Editor%0D%0ASource%20Version:%203.97.34031.0%0D%0A%0D%0A00:00:00.075%20--%3E%2000:00:04.523%0D%0AWelcome%20to%20bike%20delivery%20photo%20quiz.%0D%0APlease%20enter%20your%20name%20to%20get%20started.%0D%0A%0D%0A"}')
